@@ -1,0 +1,23 @@
+== 1. 网站登录 ==
+  PASS TestPilot 登录成功
+== 2. FSD 无客户端时网站在线数据 ==
+  PASS /api/online 200
+  PASS 未接入/空态正常
+== 3. FSD 客户端上线 → 网站可见 ==
+  PASS 网站看到 ATC ZSPH_TWR
+  PASS 网站看到 pilot CCA987
+  PASS pilot 坐标 40.0799
+== 4. 管理后台在线管理 ==
+  PASS /api/admin/online linked=true
+  PASS 含 pilot CCA987
+== 5. 网站发起踢出 → FSD 断开 ==
+  PASS /kill 返回 SUCCESS
+  PASS pilot 连接被 FSD 断开
+  PASS pilot 收到 $!! 原因文本
+== 6. 网站发起消息 → FSD 转发 ==
+  PASS /message 返回 SUCCESS
+  PASS ATC 收到 (CID) 私信
+== 7. /api/stats 在线数 ==
+  PASS atcOnline=1（pilot 已被踢）
+
+结果: 14 通过, 0 失败

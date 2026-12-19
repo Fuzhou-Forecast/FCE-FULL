@@ -1,0 +1,13 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.vscode/
+*.log
+*.log.*
+npm-debug.log*
+
+# 环境变量与系统文件
+.env
+.env.*
+.DS_Store
+Thumbs.db

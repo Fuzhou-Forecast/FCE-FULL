@@ -1,0 +1,122 @@
+/* Flycleard·FCE 全局样式：黑白双色主题，默认黑夜模式 */
+html {
+  color-scheme: dark;
+
+  /* 深色（黑夜）主题 */
+  --bg: #0a0a0c;
+  --bg-soft: #101013;
+  --navy-950: #0a0a0c;
+  --navy-900: #101013;
+  --navy-800: #17171b;
+  --navy-700: #1f1f24;
+  --navy-600: #26262c;
+  --panel: rgba(255, 255, 255, 0.05);
+  --panel-strong: rgba(10, 10, 12, 0.6);
+  --card-bg: rgba(255, 255, 255, 0.03);
+  --hover: rgba(255, 255, 255, 0.06);
+  --input-bg: rgba(255, 255, 255, 0.05);
+  --text: #f5f5f6;
+  --text-dim: #9a9aa2;
+  --line: rgba(255, 255, 255, 0.12);
+  --accent: #ffffff;
+  --accent-strong: #d9d9d9;
+  --on-accent: #0a0a0c;
+  --danger: #ff7b6b;
+  --ok: #45d483;
+  --topbar-bg: rgba(10, 10, 12, 0.6);
+  --shade-top: rgba(10, 10, 12, 0.55);
+  --shade-mid: rgba(10, 10, 12, 0.15);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --topbar-h: 64px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f4f4f5;
+  --bg-soft: #ffffff;
+  --navy-950: #f4f4f5;
+  --navy-900: #ffffff;
+  --navy-800: #fafafa;
+  --navy-700: #ececee;
+  --navy-600: #e2e2e6;
+  --panel: rgba(0, 0, 0, 0.04);
+  --panel-strong: rgba(255, 255, 255, 0.75);
+  --card-bg: rgba(0, 0, 0, 0.03);
+  --hover: rgba(0, 0, 0, 0.05);
+  --input-bg: rgba(0, 0, 0, 0.04);
+  --text: #141416;
+  --text-dim: #63636a;
+  --line: rgba(0, 0, 0, 0.14);
+  --accent: #141416;
+  --accent-strong: #000000;
+  --on-accent: #ffffff;
+  --danger: #d94a3d;
+  --ok: #16a34a;
+  --topbar-bg: rgba(255, 255, 255, 0.65);
+  --shade-top: rgba(244, 244, 245, 0.6);
+  --shade-mid: rgba(244, 244, 245, 0.2);
+  --shade: rgba(255, 255, 255, 0.45);
+  --shadow: rgba(0, 0, 0, 0.12);
+}
+
+/* 主题切换时的 2s 过渡（切换期间临时挂载） */
+html.theme-anim,
+html.theme-anim *,
+html.theme-anim *::before,
+html.theme-anim *::after {
+  transition:
+    background-color 2s ease,
+    color 2s ease,
+    border-color 2s ease,
+    box-shadow 2s ease,
+    fill 2s ease,
+    stroke 2s ease !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    'PingFang SC',
+    'Microsoft YaHei',
+    'Segoe UI',
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}

@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.vscode/
+
+# 日志
+*.log
+npm-debug.log*
+
+# 本地配置与私密数据（只提交示例与地图基础数据）
+server/config.json
+server/data/*
+!server/data/map/
+
+# 环境变量与系统文件
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# 本地配置（含密钥）与日志/构建产物
+config.json
+*.log
+*.exe
+*.exe~
+*.test
+flycleard-fsd
+dist/
